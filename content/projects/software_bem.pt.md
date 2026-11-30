@@ -101,3 +101,5 @@ Para garantir a sustentabilidade, o programa prevê a captação de recursos por
 ## Como participar/contribuir
 
 Docentes, discentes, profissionais e instituições interessadas em colaborar com o Software para o Bem podem entrar em contato com o prof. {{< link-interno "/people/george_marsicano" "George Marsicano Corrêa" >}} (georgemarsicano @unb.br). Esta é uma oportunidade de participar de um movimento que une tecnologia, cidadania e inovação social, gerando soluções que fazem a diferença na vida das pessoas.
+
+A entrada em novas equipes acontece por chamadas com prazo, publicadas em {{< link-interno "/oportunidades" "Oportunidades" >}}. A chamada 2026.2 está encerrada, e o resultado final está em {{< link-interno "/posts/news-post.044" "Software para o Bem 2026.2: resultado final da seleção" >}}.

@@ -3,8 +3,6 @@ title: "O Software para o Bem está chamando — e tem lugar para você"
 date: 2026-10-10T09:00:00-03:00
 draft: false
 weight: 500
-featured: true
-featured_until: 2026-12-31
 language: pt
 featured_image: "../assets/images/featured/projeto_Software_Bem.png"
 summary: "Seis anos, cinco frentes, 21 iniciativas sociais apoiadas e dois aplicativos registrados no INPI. O macroprojeto de impacto social do CEDIS abre as portas para docentes, estudantes, profissionais e instituições."
@@ -53,6 +51,8 @@ Projeto de verdade, equipe multidisciplinar, problema com consequência. Publica
 
 ## Como entrar
 
-Para entrar em uma equipe, há uma chamada com prazo: as inscrições ficam abertas de **14/10 a 20/10 de 2026** e são feitas pelo [formulário da chamada](https://docs.google.com/forms/d/e/1FAIpQLSe8cRwFneaTgJ7GFylTX5wxwQysCNY3wid8AlqT6xp5l6ye-A/viewform). A página da chamada detalha as **cinco linhas de projeto** do programa — de assistência social e doações a cultura e cidadania: {{< link-interno "/opportunities/software-bem-linhas-projeto" "Software para o Bem — linhas de projeto abertas para novas equipes" >}}.
+**Atualização (30/11/2026):** as inscrições desta chamada terminaram em 20/10/2026, e o resultado final já foi divulgado: {{< link-interno "/posts/news-post.044" "Software para o Bem 2026.2: resultado final da seleção" >}}.
+
+Para entrar em uma equipe, há uma chamada com prazo: as inscrições ficam abertas de **14/10 a 20/10 de 2026** e são feitas pelo formulário da chamada. A página da chamada detalha as **cinco linhas de projeto** do programa — de assistência social e doações a cultura e cidadania: {{< link-interno "/opportunities/software-bem-linhas-projeto" "Software para o Bem 2026.2 - Chamada para novas equipes nas linhas de projeto" >}}.
 
 O programa é coordenado pelo professor {{< link-interno "/people/george_marsicano" "George Marsicano Corrêa" >}}, com os professores {{< link-interno "/people/ricardo_ajax" "Ricardo Ajax Dias Kosloski" >}} e {{< link-interno "/people/sergio_freitas" "Sergio Antônio Andrade de Freitas" >}} entre seus pesquisadores, no CEDIS/FCTE-UnB.

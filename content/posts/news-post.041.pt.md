@@ -3,8 +3,6 @@ title: "Software para o Bem 2026.2: resultado da Fase 1 da seleção"
 date: 2026-11-06T09:00:00-03:00
 draft: false
 weight: 500
-featured: true
-featured_until: 2026-12-31
 language: pt
 featured_image: "../assets/images/featured/projeto_Software_Bem.png"
 summary: "Cinquenta pessoas foram classificadas na Fase 1 do processo de seleção do Software para o Bem 2026.2. Confira a lista completa."
@@ -24,6 +22,8 @@ related_ids:
 ---
 
 Brasília, 6 de novembro de 2026
+
+**Atualização (30/11/2026):** o resultado final da seleção foi divulgado. Veja {{< link-interno "/posts/news-post.044" "Software para o Bem 2026.2: resultado final da seleção" >}}.
 
 O {{< link-interno "/projects/software_bem" "Software para o Bem" >}} divulga o resultado da **Fase 1 do processo de seleção 2026.2**, referente à chamada aberta de 14 a 20 de outubro para as {{< link-interno "/opportunities/software-bem-linhas-projeto" "cinco linhas de projeto do programa" >}}.
 
@@ -86,6 +86,8 @@ Foram **50 pessoas classificadas**. A lista abaixo reproduz o documento oficial,
 | P09 | Vinicius Cerqueira de Sal |
 | P78 | Yasmim de Souza Santos |
 
-## Próximos passos
+## Resultado final
 
-As informações sobre as etapas seguintes do processo serão divulgadas pela coordenação do programa. Dúvidas podem ser encaminhadas ao coordenador do Software para o Bem, Prof. {{< link-interno "/people/george_marsicano" "George Marsicano Corrêa" >}}.
+As 50 pessoas classificadas seguiram para a Fase 2: 45 foram convocadas para as dinâmicas e 5 foram pré-selecionadas. O resultado final, com a situação das 80 inscrições, foi divulgado em 30 de novembro de 2026: {{< link-interno "/posts/news-post.044" "Software para o Bem 2026.2: resultado final da seleção" >}}.
+
+Dúvidas podem ser encaminhadas ao coordenador do Software para o Bem, Prof. {{< link-interno "/people/george_marsicano" "George Marsicano Corrêa" >}}.

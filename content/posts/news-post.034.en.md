@@ -3,8 +3,6 @@ title: "Software for Good is calling — and there is a place for you"
 date: 2026-10-10T09:00:00-03:00
 draft: false
 weight: 500
-featured: true
-featured_until: 2026-12-31
 language: en
 featured_image: "../assets/images/featured/projeto_Software_Bem.png"
 summary: "Six years, five fronts, 21 social initiatives supported and two applications registered at INPI. The CEDIS social-impact umbrella programme is opening its doors to faculty, students, professionals and institutions."
@@ -53,6 +51,8 @@ A real project, a multidisciplinary team, a problem with consequences. Publicati
 
 ## How to join
 
-To join a team, there is a call with a deadline: applications are open from **14 to 20 October 2026** and are made through the [call form](https://docs.google.com/forms/d/e/1FAIpQLSe8cRwFneaTgJ7GFylTX5wxwQysCNY3wid8AlqT6xp5l6ye-A/viewform). The call page sets out the programme's **five project lines** — from social assistance and donations to culture and citizenship: {{< link-interno "/opportunities/software-bem-linhas-projeto" "Software for Good — project lines open to new teams" >}}.
+**Update (30 November 2026):** applications for this call ended on 20 October 2026, and the final results have been published: {{< link-interno "/posts/news-post.044" "Software for Good 2026.2: final selection results" >}}.
+
+To join a team, there is a call with a deadline: applications are open from **14 to 20 October 2026** and are made through the call form. The call page sets out the programme's **five project lines** — from social assistance and donations to culture and citizenship: {{< link-interno "/opportunities/software-bem-linhas-projeto" "Software for Good 2026.2 - Call for new teams in the project lines" >}}.
 
 The programme is coordinated by Professor {{< link-interno "/people/george_marsicano" "George Marsicano Corrêa" >}}, with Professors {{< link-interno "/people/ricardo_ajax" "Ricardo Ajax Dias Kosloski" >}} and {{< link-interno "/people/sergio_freitas" "Sergio Antônio Andrade de Freitas" >}} among its researchers, at CEDIS/FCTE-UnB.

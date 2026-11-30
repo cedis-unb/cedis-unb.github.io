@@ -1,5 +1,5 @@
 ---
-title: "Software for Good - project lines open to new teams"
+title: "Software for Good 2026.2 - Call for new teams in the project lines"
 date: 2026-10-13T09:00:00-03:00
 draft: false
 language: en
@@ -16,14 +16,21 @@ project: project_software_bem
 responsible:
 - george_marsicano
 source: /posts/news-post.034/
-summary: "Applications closed on 20 October 2026. Phase 1 results published on 6 November. Five project lines of the Software for Good umbrella programme."
+summary: "Call closed. Applications ran from 14 to 20 October 2026, with 80 applications. Final results published on 30 November: 26 people selected, 5 pre-selected and 49 on the reserve list."
 noindex: true
 ---
-> This call is closed: applications ended on **20 October 2026**. Results and next stages are listed under **Selection updates**, just above.
+**Call closed.** Applications ended on **20 October 2026** and the **final results** were published on **30 November 2026**: {{< link-interno "/posts/news-post.044" "Software for Good 2026.2: final selection results" >}}. All stages are listed under **Selection updates**, just above.
 
 {{< link-interno "/projects/software_bem" "Software for Good" >}} organises its development fronts into **five project lines**. Each line delimits a field of social impact and guides the choice of problem, partner and software scope.
 
-The new call is open from **14 to 20 October 2026**. There is room for **students** who want their final thesis to serve someone after it is handed in, **faculty** from any field, **professionals** willing to give a few hours of their experience, and **institutions** with a real social need and no one to turn it into technology. The programme's rule is non-negotiable: the solution reaches the end user at no cost.
+The 2026.2 call was open from **14 to 20 October 2026** and received **80 applications**. It was addressed to **students** who want their final thesis to serve someone after it is handed in, **faculty** from any field, **professionals** willing to give a few hours of their experience, and **institutions** with a real social need and no one to turn it into technology. The programme's rule is non-negotiable: the solution reaches the end user at no cost.
+
+## Selection stages and results
+
+1. **Applications (14 to 20 October 2026):** 80 applications received.
+2. **Phase 1 (results on 6 November 2026):** 50 people shortlisted. See {{< link-interno "/posts/news-post.041" "Software for Good 2026.2: Phase 1 selection results" >}}.
+3. **Phase 2:** of the 50 people shortlisted, 45 were called for the group dynamics and 5 were pre-selected.
+4. **Final results (30 November 2026):** 26 people selected in Phase 2, 5 pre-selected and 49 on the reserve list. See {{< link-interno "/posts/news-post.044" "Software for Good 2026.2: final selection results" >}}.
 
 ## The five lines
 
@@ -57,15 +64,11 @@ Solutions that value cultural expression, widen access to information and encour
 
 Beyond giving visibility to these initiatives, technology strengthens the management and sustainability of the institutions involved. Communication systems, internal organisation platforms, transparency channels and mobilisation tools ease the dialogue with volunteers, partners and communities — producing organisations that are more accessible, more connected and better prepared to defend culture, widen citizenship and generate collective impact.
 
-## How to apply
+## How applications worked
 
-Applications are made **exclusively through the call form**, open from **14 to 20 October 2026**:
+Applications were made **exclusively through the call form**, open from **14 to 20 October 2026**, and are now closed. In the form, each person stated who they are, which project line interested them most and what they would like to do. Institutions could present directly the social need they want to turn into technology.
 
-- [Application form — Software for Good](https://docs.google.com/forms/d/e/1FAIpQLSe8cRwFneaTgJ7GFylTX5wxwQysCNY3wid8AlqT6xp5l6ye-A/viewform)
-
-In the form you state who you are, which project line interests you most and what you would like to do. Institutions may present directly the social need they want to turn into technology.
-
-Questions about the programme may be sent to the coordinator, Prof. {{< link-interno "/people/george_marsicano" "George Marsicano Corrêa" >}} ([georgemarsicano@unb.br](mailto:georgemarsicano@unb.br)) — but an application is only registered through the form.
+New calls from the programme are published under {{< link-interno "/opportunities" "Opportunities" >}}. Questions about the programme or about the results may be sent to the coordinator, Prof. {{< link-interno "/people/george_marsicano" "George Marsicano Corrêa" >}} ([georgemarsicano@unb.br](mailto:georgemarsicano@unb.br)).
 
 ## Learn more
 

@@ -101,3 +101,5 @@ To ensure sustainability, the program includes strategies for obtaining funding 
 ## How to participate/contribute
 
 Faculty, students, professionals, and institutions interested in collaborating with Software for Good may contact professor {{< link-interno "/people/george_marsicano" "George Marsicano Corrêa" >}} (georgemarsicano@unb.br). This is an opportunity to join a movement that combines technology, citizenship, and social innovation to generate solutions that make a real difference in people's lives.
+
+New teams join through calls with a deadline, published under {{< link-interno "/opportunities" "Opportunities" >}}. The 2026.2 call is closed, and the final results are in {{< link-interno "/posts/news-post.044" "Software for Good 2026.2: final selection results" >}}.

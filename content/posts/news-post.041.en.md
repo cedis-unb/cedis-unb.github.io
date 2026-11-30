@@ -3,8 +3,6 @@ title: "Software for Good 2026.2: Phase 1 selection results"
 date: 2026-11-06T09:00:00-03:00
 draft: false
 weight: 500
-featured: true
-featured_until: 2026-12-31
 language: en
 featured_image: "../assets/images/featured/projeto_Software_Bem.png"
 summary: "Fifty people were shortlisted in Phase 1 of the Software for Good 2026.2 selection process. See the full list."
@@ -24,6 +22,8 @@ related_ids:
 ---
 
 Brasilia, November 6, 2026
+
+**Update (30 November 2026):** the final selection results have been published. See {{< link-interno "/posts/news-post.044" "Software for Good 2026.2: final selection results" >}}.
 
 {{< link-interno "/projects/software_bem" "Software for Good" >}} announces the results of **Phase 1 of the 2026.2 selection process**, for the call open from 14 to 20 October for the programme's {{< link-interno "/opportunities/software-bem-linhas-projeto" "five project lines" >}}.
 
@@ -86,6 +86,8 @@ Brasilia, November 6, 2026
 | P09 | Vinicius Cerqueira de Sal |
 | P78 | Yasmim de Souza Santos |
 
-## Next steps
+## Final results
 
-Information about the following stages of the process will be announced by the programme coordination. Questions can be sent to the Software for Good coordinator, Prof. {{< link-interno "/people/george_marsicano" "George Marsicano Corrêa" >}}.
+The 50 people shortlisted went on to Phase 2: 45 were called for the group dynamics and 5 were pre-selected. The final results, with the outcome of all 80 applications, were published on 30 November 2026: {{< link-interno "/posts/news-post.044" "Software for Good 2026.2: final selection results" >}}.
+
+Questions can be sent to the Software for Good coordinator, Prof. {{< link-interno "/people/george_marsicano" "George Marsicano Corrêa" >}}.
