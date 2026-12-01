@@ -1,6 +1,6 @@
 ---
 author: CEDIS
-title: "AbyssIA"
+title: "AbyssIA: a viagem além do desconhecido"
 date: 2026-12-01T09:00:00-03:00
 language: pt
 product_language: pt
@@ -35,7 +35,7 @@ tags:
 
 O **AbyssIA** é uma plataforma web gamificada para o ensino introdutório dos fundamentos dos **grandes modelos de linguagem (LLMs)**. O produto é desenvolvido por **Israel Thalles Dutra dos Santos** em seu trabalho de conclusão de curso em Engenharia de Software, sob orientação do Prof. {{< link-interno "/people/sergio_freitas" "Sergio Freitas" >}}, com apoio acadêmico do **Centro de Estudos, Desenvolvimento e Inovação em Software (CEDIS)**, articulando ensino de inteligência artificial, gamificação e aprendizagem ativa.
 
-A plataforma está disponível em [https://abyssia.cedis.tec.br](https://abyssia.cedis.tec.br) e organiza o aprendizado como uma **jornada de exploração arqueológica**. O estudante assume o papel de um explorador que percorre as camadas de um abismo em busca dos saberes de uma civilização perdida. Os conteúdos sobre inteligência artificial e LLMs fazem parte da progressão da expedição, em vez de aparecerem isolados. O lema da plataforma é "A viagem além do desconhecido".
+A plataforma está disponível em [https://abyssia.cedis.tec.br](https://abyssia.cedis.tec.br) e organiza o aprendizado como uma **jornada de exploração arqueológica**. O estudante assume o papel de um explorador que percorre as camadas de um abismo em busca dos saberes de uma civilização perdida. Os conteúdos sobre inteligência artificial e LLMs fazem parte da progressão da expedição, em vez de aparecerem isolados.
 
 ## Objetivos do Projeto
 

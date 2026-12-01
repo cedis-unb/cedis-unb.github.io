@@ -1,6 +1,6 @@
 ---
 author: CEDIS
-title: "AbyssIA"
+title: "AbyssIA: the journey beyond the unknown"
 date: 2026-12-01T09:00:00-03:00
 language: en
 product_language: pt
@@ -35,7 +35,7 @@ tags:
 
 **AbyssIA** is a gamified web platform for introductory teaching of the fundamentals of **large language models (LLMs)**. The product is being developed by **Israel Thalles Dutra dos Santos** as his bachelor's thesis in Software Engineering, under the supervision of Prof. {{< link-interno "/people/sergio_freitas" "Sergio Freitas" >}}, with academic support from the **Center for Studies, Development, and Innovation in Software (CEDIS)**, bringing together artificial intelligence education, gamification, and active learning.
 
-The platform is available at [https://abyssia.cedis.tec.br](https://abyssia.cedis.tec.br), in Portuguese, and organizes learning as a **journey of archaeological exploration**. The student takes the role of an explorer who travels through the layers of an abyss in search of the knowledge of a lost civilization. Content about artificial intelligence and LLMs is part of the expedition's progression rather than presented in isolation. The platform's motto is "A viagem além do desconhecido" (The journey beyond the unknown).
+The platform is available at [https://abyssia.cedis.tec.br](https://abyssia.cedis.tec.br), in Portuguese, and organizes learning as a **journey of archaeological exploration**. The student takes the role of an explorer who travels through the layers of an abyss in search of the knowledge of a lost civilization. Content about artificial intelligence and LLMs is part of the expedition's progression rather than presented in isolation. The title comes from the platform's motto, "A viagem além do desconhecido".
 
 ## Project Objectives
 
