@@ -17,7 +17,7 @@ responsible:
 publications: []
 weight: 7
 featured_image: "../assets/images/featured/abyssia-logo.webp"
-summary: Gamified web platform, developed as a bachelor's thesis with academic support from CEDIS, for introductory teaching of the fundamentals of large language models (LLMs), with an exploration trail, quizzes, challenges, collectible relics, a journal, and mind maps.
+summary: Gamified web platform for introductory teaching of the fundamentals of large language models (LLMs).
 authorimage: ../assets/images/global/author.webp
 categories:
 - products
