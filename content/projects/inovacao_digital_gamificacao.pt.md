@@ -20,6 +20,7 @@ areas:
 partners: []
 funding_agencies: []
 products:
+- abyssia
 - atloria
 - devdog
 - gitranking
@@ -84,7 +85,7 @@ O projeto tem como objetivos principais:
 Entre as frentes conectadas a este projeto estão:
 
 - produtos de apoio ao ensino de engenharia de software, incluindo {{< link-interno "/products/devdog" "DevDog" >}}, {{< link-interno "/products/gitranking" "Git Ranking" >}} e {{< link-interno "/products/moodlegam" "MoodleGam" >}};
-- experiências digitais de aprendizagem ativa, visualização e apresentação interativa, incluindo {{< link-interno "/products/atloria" "Atloria" >}} e {{< link-interno "/products/deckmanager" "CEDIS Deck Manager" >}};
+- experiências digitais de aprendizagem ativa, visualização e apresentação interativa, incluindo {{< link-interno "/products/abyssia" "AbyssIA" >}}, {{< link-interno "/products/atloria" "Atloria" >}} e {{< link-interno "/products/deckmanager" "CEDIS Deck Manager" >}};
 - soluções digitais com impacto educacional e social, como {{< link-interno "/products/nativo" "Nativo" >}}; e
 - estudos sobre perfis motivacionais, indicadores de aprendizagem e personalização de ambientes educacionais.
 
@@ -99,6 +100,7 @@ Entre as frentes conectadas a este projeto estão:
 
 ## Produções e produtos relacionados
 
+- {{< link-interno "/products/abyssia" "AbyssIA" >}}
 - {{< link-interno "/products/atloria" "Atloria" >}}
 - {{< link-interno "/projects/ecossistema_cedis" "Ecossistema CEDIS" >}} (Deck Manager, Slides, Concept Studio, Atlas do Conhecimento, Learning Passport e Learning Analytics)
 - {{< link-interno "/products/devdog" "DevDog" >}}

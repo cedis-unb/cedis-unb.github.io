@@ -54,14 +54,16 @@ people:
   - people
   - tcc
   title:
-    pt: Gamificação
-    en: Gamification
+    pt: 'AbyssIA: uma plataforma gamificada para o ensino dos fundamentos dos grandes modelos de linguagem'
+    en: 'AbyssIA: a gamified platform for teaching the fundamentals of large language models'
   program: curso_esw2
   advisors:
   - sergio_freitas
   tags:
   - active
   - gamification
+  - ai
+  - nlp
   year: 2026
 - name: Christian Hirsch Santos
   slug: christian_hirsch_santos

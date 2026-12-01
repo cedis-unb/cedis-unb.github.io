@@ -20,6 +20,7 @@ areas:
 partners: []
 funding_agencies: []
 products:
+- abyssia
 - atloria
 - devdog
 - gitranking
@@ -84,7 +85,7 @@ The main objectives are to:
 Connected fronts include:
 
 - products supporting software engineering education, including {{< link-interno "/products/devdog" "DevDog" >}}, {{< link-interno "/products/gitranking" "Git Ranking" >}}, and {{< link-interno "/products/moodlegam" "MoodleGam" >}};
-- digital experiences for active learning, visualization, and interactive presentations, including {{< link-interno "/products/atloria" "Atloria" >}} and {{< link-interno "/products/deckmanager" "CEDIS Deck Manager" >}};
+- digital experiences for active learning, visualization, and interactive presentations, including {{< link-interno "/products/abyssia" "AbyssIA" >}}, {{< link-interno "/products/atloria" "Atloria" >}}, and {{< link-interno "/products/deckmanager" "CEDIS Deck Manager" >}};
 - digital solutions with educational and social impact, such as {{< link-interno "/products/nativo" "Nativo" >}}; and
 - studies on motivational profiling, learning indicators, and personalization of educational environments.
 
@@ -99,6 +100,7 @@ Connected fronts include:
 
 ## Related outputs and products
 
+- {{< link-interno "/products/abyssia" "AbyssIA" >}}
 - {{< link-interno "/products/atloria" "Atloria" >}}
 - {{< link-interno "/projects/ecossistema_cedis" "Ecossistema CEDIS" >}} (Deck Manager, Slides, Concept Studio, Atlas do Conhecimento, Learning Passport and Learning Analytics)
 - {{< link-interno "/products/devdog" "DevDog" >}}
