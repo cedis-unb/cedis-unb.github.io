@@ -1,6 +1,6 @@
 # Identificador do build publicado. `source` é o commit de FONTE que
 # gerou este docs/, nao o commit que o publica.
-source=e6100e58b4406e7300385a5d8579b7072adc6219
-short=e6100e58b4
+source=bb83186ea7e421de12186b1546e253f3dbe6c9b4
+short=bb83186ea7
 dirty=no
-built=2026-12-04T19:44:11Z
+built=2026-12-04T19:52:00Z
