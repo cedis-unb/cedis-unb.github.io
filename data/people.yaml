@@ -1467,8 +1467,8 @@ people:
   - people
   - master_student
   title:
-    pt: Proposição de Melhoria de Usabilidade da Interação entre Usuário e Sistema Corporativo do Exército Brasileiro
-    en: Proposal for Improving the Usability of the Interaction Between User and Corporate System of the Brazilian Army
+    pt: 'Usabilidade do SICAPEX: um estudo sobre a interação entre usuários e o sistema de cadastramento do Exército Brasileiro'
+    en: "Usability of SICAPEX: a study on the interaction between users and the Brazilian Army's registration system"
   program: curso_ppca
   advisors:
   - george_marsicano
@@ -1512,20 +1512,6 @@ people:
   year: 2022
 - name: Lucas Kuniyoshi
   slug: lucas_kuniyoshi
-  categories:
-  - people
-  - master_student
-  title:
-    pt: (Em definição)
-    en: (not defined)
-  program: curso_ppca
-  advisors:
-  - andre_lanna
-  tags:
-  - active
-  year: 2021
-- name: Suéllyn Schopping
-  slug: suellyn_schopping
   categories:
   - people
   - master_student

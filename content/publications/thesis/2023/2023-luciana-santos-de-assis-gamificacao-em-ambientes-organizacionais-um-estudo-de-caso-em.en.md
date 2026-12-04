@@ -1,13 +1,12 @@
 ---
-title: Critical Evaluation and Case Study on the Implementation of Gamification in
-  Organizational Contexts
+title: 'Gamification in Organizational Environments: A Case Study in a Public Enterprise'
 date: '2023-01-01T00:00:00-03:00'
 draft: false
 language: en
-translationKey: publication_2023_luciana_santos_de_assis_avaliacao_critica_e_estudo_de_caso_sobre_a_implementacao_de_g
+translationKey: publication_2023_luciana_santos_de_assis_gamificacao_em_ambientes_organizacionais_um_estudo_de_caso_em
 generated_by: scripts/build_publications.py
 canonical_source: data/productions.yaml
-id: publication_2023_luciana_santos_de_assis_avaliacao_critica_e_estudo_de_caso_sobre_a_implementacao_de_g
+id: publication_2023_luciana_santos_de_assis_gamificacao_em_ambientes_organizacionais_um_estudo_de_caso_em
 publication_index: 62
 publication_group: thesis
 publication_type: dissertation
@@ -54,12 +53,13 @@ summary: Gamification is a way to use game elements and apply them in real-world
   was made available to a group of twenty-seven participants to evaluate the effects
   of the proposed solution. Overall, the results indicated an improvement in the motivational
   perception regarding the use of the system.
-bibtex: "@mastersthesis{2023-luciana-santos-de-assis-avaliacao-critica-e-estudo-de-caso-sobre-a-implementacao-de-g,\n\
-  \  author = {Luciana Santos de Assis},\n  title = {Critical Evaluation and Case\
-  \ Study on the Implementation of Gamification in Organizational Contexts},\n  year\
-  \ = {2023}\n}"
+bibtex: "@mastersthesis{2023-luciana-santos-de-assis-gamificacao-em-ambientes-organizacionais-um-estudo-de-caso-em,\n\
+  \  author = {Luciana Santos de Assis},\n  title = {Gamification in Organizational\
+  \ Environments: A Case Study in a Public Enterprise},\n  year = {2023}\n}"
 aliases:
+- /publications/2023-luciana-santos-de-assis-gamificacao-em-ambientes-organizacionais-um-estudo-de-caso-em/
 - /publications/2023-luciana-santos-de-assis-avaliacao-critica-e-estudo-de-caso-sobre-a-implementacao-de-g/
+- /publications/thesis/2023/2023-luciana-santos-de-assis-avaliacao-critica-e-estudo-de-caso-sobre-a-implementacao-de-g/
 ---
 ## Abstract
 

@@ -1846,8 +1846,8 @@ items:
   - authors:
       - Dione Ramos Canuto Moura
     title:
-      pt: Proposição de Melhoria de Usabilidade da Interação entre Usuário e Sistema Corporativo do Exército Brasileiro
-      en: Proposal for Improving the Usability of the Interaction Between User and Corporate System of the Brazilian Army
+      pt: 'Usabilidade do SICAPEX: um estudo sobre a interação entre usuários e o sistema de cadastramento do Exército Brasileiro'
+      en: "Usability of SICAPEX: a study on the interaction between users and the Brazilian Army's registration system"
     summary:
       pt: 'O SiCaPEx, Sistema de Cadastramento de Pessoal do Exército, desempenha um papel essencial na gestão eficiente de informações para os processos de pessoal no Exército Brasileiro. Entretanto, ao
         longo do tempo, observou-se um aumento nas dificuldades operacionais e no desempenho do software, evidenciado pelo crescente número de pedidos de suporte relacionados à usabilidade do sistema. Este
@@ -1888,6 +1888,8 @@ items:
     defense_date: 2025-01-10
     year: 2025
     defesa_id: dione-moura-2025-01-10
+    legacy_slugs:
+      - 2025-dione-ramos-canuto-moura-proposicao-de-melhoria-de-usabilidade-da-interacao-entre-usu
   - authors:
       - Arthur Rocha Temporim de Lacerda
     title:
@@ -1934,8 +1936,8 @@ items:
   - authors:
       - Luciana Santos de Assis
     title:
-      pt: Avaliação crítica e estudo de caso sobre a implementação de gamificação em contextos organizacionais
-      en: Critical Evaluation and Case Study on the Implementation of Gamification in Organizational Contexts
+      pt: 'Gamificação em Ambientes Organizacionais: Um Estudo de Caso em uma Empresa Pública'
+      en: 'Gamification in Organizational Environments: A Case Study in a Public Enterprise'
     summary:
       pt: A gamificação é uma maneira de utilizar elementos de jogos e aplicá-los em contextos do mundo real para motivar pessoas e criar um ambiente mais produtivo. Considerada uma ferramenta 
         destinada a aumentar o engajamento, a gamificação pode ser aplicada em diversas áreas, incluindo atividades organizacionais. Este trabalho propõe a realização de um Estudo de Caso na Empresa 
@@ -1974,6 +1976,8 @@ items:
     defense_date: 2023-12-21
     year: 2023
     defesa_id: luciana-assis-2023-12-21
+    legacy_slugs:
+      - 2023-luciana-santos-de-assis-avaliacao-critica-e-estudo-de-caso-sobre-a-implementacao-de-g
   - authors:
       - Edmilson Cosme da Silva
     title:

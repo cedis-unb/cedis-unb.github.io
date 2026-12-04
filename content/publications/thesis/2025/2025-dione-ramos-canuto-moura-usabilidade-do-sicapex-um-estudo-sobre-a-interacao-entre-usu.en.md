@@ -1,13 +1,13 @@
 ---
-title: Proposal for Improving the Usability of the Interaction Between User and Corporate
-  System of the Brazilian Army
+title: 'Usability of SICAPEX: a study on the interaction between users and the Brazilian
+  Army''s registration system'
 date: '2025-01-01T00:00:00-03:00'
 draft: false
 language: en
-translationKey: publication_2025_dione_ramos_canuto_moura_proposicao_de_melhoria_de_usabilidade_da_interacao_entre_usu
+translationKey: publication_2025_dione_ramos_canuto_moura_usabilidade_do_sicapex_um_estudo_sobre_a_interacao_entre_usu
 generated_by: scripts/build_publications.py
 canonical_source: data/productions.yaml
-id: publication_2025_dione_ramos_canuto_moura_proposicao_de_melhoria_de_usabilidade_da_interacao_entre_usu
+id: publication_2025_dione_ramos_canuto_moura_usabilidade_do_sicapex_um_estudo_sobre_a_interacao_entre_usu
 publication_index: 60
 publication_group: thesis
 publication_type: dissertation
@@ -56,12 +56,14 @@ summary: SiCaPEx, the Brazilian Army Personnel Registration System, plays an ess
   It is expected that the results of this research will contribute significantly to
   more efficient personnel management, directly impacting the administrative and operational
   activities of the Brazilian Army.
-bibtex: "@mastersthesis{2025-dione-ramos-canuto-moura-proposicao-de-melhoria-de-usabilidade-da-interacao-entre-usu,\n\
-  \  author = {Dione Ramos Canuto Moura},\n  title = {Proposal for Improving the Usability\
-  \ of the Interaction Between User and Corporate System of the Brazilian Army},\n\
+bibtex: "@mastersthesis{2025-dione-ramos-canuto-moura-usabilidade-do-sicapex-um-estudo-sobre-a-interacao-entre-usu,\n\
+  \  author = {Dione Ramos Canuto Moura},\n  title = {Usability of SICAPEX: a study\
+  \ on the interaction between users and the Brazilian Army's registration system},\n\
   \  year = {2025}\n}"
 aliases:
+- /publications/2025-dione-ramos-canuto-moura-usabilidade-do-sicapex-um-estudo-sobre-a-interacao-entre-usu/
 - /publications/2025-dione-ramos-canuto-moura-proposicao-de-melhoria-de-usabilidade-da-interacao-entre-usu/
+- /publications/thesis/2025/2025-dione-ramos-canuto-moura-proposicao-de-melhoria-de-usabilidade-da-interacao-entre-usu/
 ---
 ## Abstract
 

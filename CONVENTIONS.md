@@ -805,6 +805,23 @@ Recortes específicos já adotados:
 - Publicações de Ricardo Ajax Dias Kosloski no CEDIS devem considerar
   **2014 em diante**.
 
+### 2.8.0 `legacy_slugs` (endereços antigos de uma publicação)
+
+O slug da página de publicação deriva de ano, primeiro autor e título. Corrigir
+o título de um item em `data/productions.yaml` renomeia a página e muda o
+endereço. Para que os endereços antigos continuem respondendo, liste no item os
+slugs que ele já teve:
+
+```yaml
+legacy_slugs:
+  - 2025-dione-ramos-canuto-moura-proposicao-de-melhoria-de-usabilidade-da-interacao-entre-usu
+```
+
+`scripts/build_publications.py` gera, para cada slug antigo, um alias no
+endereço curto (`/publications/<slug>/`) e outro no canônico
+(`/publications/<grupo>/<ano>/<slug>/`). É o mesmo papel de `legacy_ids` em
+`data/defesas.yaml`. Links internos devem apontar para o slug atual.
+
 ### 2.8.1 `historical_no_defense_record: true` (opt-out de banca formal)
 
 Itens muito antigos (tipicamente especializações do PPCA 2008-2010) têm

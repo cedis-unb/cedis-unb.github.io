@@ -361,6 +361,24 @@ def make_item_payload(item: dict[str, Any], index: int, people_index: list[dict[
     }
 
 
+def aliases_for(payload: dict[str, Any]) -> list[str]:
+    """Aliases da página de publicação.
+
+    O slug deriva de ano, primeiro autor e título; corrigir o título renomeia
+    a página. `legacy_slugs` no item lista os slugs que a publicação já teve,
+    para que os endereços antigos (o curto e o canônico) continuem
+    respondendo por redirecionamento. Mesmo papel de `legacy_ids` em
+    `data/defesas.yaml`.
+    """
+    aliases = [f"/publications/{payload['slug']}/"]
+    for legacy in payload["item"].get("legacy_slugs") or []:
+        legacy = text(legacy).strip().strip("/")
+        if legacy and legacy != payload["slug"]:
+            aliases.append(f"/publications/{legacy}/")
+            aliases.append(f"/publications/{payload['group']}/{payload['year']}/{legacy}/")
+    return aliases
+
+
 def frontmatter(payload: dict[str, Any], lang: str) -> str:
     item = payload["item"]
     title = title_for(item, lang)
@@ -403,7 +421,7 @@ def frontmatter(payload: dict[str, Any], lang: str) -> str:
         "zenodo_record": localized_resource(item.get("zenodo_record"), lang),
         "summary": summary,
         "bibtex": bibtex_for(item, lang, payload["slug"]),
-        "aliases": [f"/publications/{payload['slug']}/"],
+        "aliases": aliases_for(payload),
     }
     co_advisors = [text(t) for t in item.get("co_advisors") or [] if text(t)]
     if co_advisors:
