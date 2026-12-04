@@ -10139,3 +10139,37 @@ items:
     defense_date: 2014-06-27
     year: 2014
     defesa_id: vitor-moraes-2014-06-27
+  - authors:
+      - Sergio Antônio Andrade de Freitas
+      - George Marsicano Corrêa
+      - Carlos Roberto Viana
+      - Alessandra de Melo e Silva
+      - Bruno Lutiano Azevedo da Silva
+      - Byron Loureiro Lanverly de Melo Junior
+      - Thays Maria da Conceição Silva Carvalho
+      - Fernando A. Aires Lins
+      - Leandro Marques Queiros
+      - Milton Lima
+    title:
+      pt: 'Cyber Threat Intelligence Sharing: A Systematic Literature Review of Conceptual Artifacts, Technical Solutions, Interoperability Mechanisms, and Semantic Structures'
+      en: 'Cyber Threat Intelligence Sharing: A Systematic Literature Review of Conceptual Artifacts, Technical Solutions, Interoperability Mechanisms, and Semantic Structures'
+    summary:
+      pt: 'Este artigo apresenta uma revisão sistemática da literatura sobre o compartilhamento de inteligência de ameaças cibernéticas (CTI), cobrindo publicações de 2021 a 2025. A revisão foi planejada segundo Kitchenham e Charters e relatada em alinhamento com o PRISMA 2020, com a triagem apoiada pelo Rayyan e a extração e a consolidação apoiadas pelo Evidentia Review. Dos 903 registros identificados, 898 permaneceram após a remoção de duplicatas, e 172 estudos primários foram incluídos. Para lidar com a heterogeneidade terminológica e técnica, o corpus foi organizado em quatro grupos analíticos: artefatos conceituais (G1), artefatos técnicos e plataformas de inteligência de ameaças (G2), padrões e protocolos de interoperabilidade (G3) e estruturas semânticas e taxonômicas (G4). A síntese combinou estatística descritiva, contagem de votos, síntese narrativa qualitativa e temática, matrizes operacionais e uma rubrica ordinal de evidência (E0 a E5) para efetividade, adoção, impacto e escalabilidade. O corpus mostra uma assimetria clara: o progresso técnico está mais bem documentado do que a adoção sustentada e o impacto de longo prazo. Os agrupamentos de evidência mais densos concentram-se em confiança e privacidade, operacionalização do ciclo de CTI, plataformas e infraestruturas de disseminação, integração operacional, formatos acionáveis de interoperabilidade e estruturas semânticas para padronização e integração. Ao longo do corpus, os trade-offs recorrentes envolvem privacidade versus detalhe, descentralização versus sobrecarga, curadoria versus tempestividade, automação versus falsos positivos e custos de operação versus expressividade semântica versus custos de manutenção. A resposta à questão de pesquisa é condicional, e não prescritiva: o campo avançou de forma substancial em mecanismos, plataformas, padrões e suporte semântico ao compartilhamento de CTI, mas a base de evidências ainda é limitada para afirmações fortes sobre adoção multiorganizacional sustentada, impacto longitudinal e superioridade universal de qualquer família de soluções.'
+      en: 'This article presents a systematic literature review on cyber threat intelligence (CTI) sharing covering publications from 2021 to 2025. The review was planned according to Kitchenham and Charters and reported in alignment with Preferred Reporting Items for Systematic reviews and Meta-Analyses (PRISMA) 2020, with screening supported by Rayyan and extraction and consolidation supported by Evidentia Review. From 903 identified records, 898 remained after deduplication, and 172 primary studies were included. To manage terminological and technical heterogeneity, the corpus was organized into four analytical groups: conceptual artifacts (G1), technical artifacts and threat intelligence platforms (G2), interoperability standards and protocols (G3), and semantic and taxonomic structures (G4). The synthesis combined descriptive statistics, vote counting, qualitative and thematic narrative synthesis, operational matrices, and an ordinal evidence rubric (E0–E5) for effectiveness, adoption, impact, and scalability. The corpus shows a clear asymmetry: technical progress is more strongly documented than sustained adoption and long-term impact. Evidence clusters with higher density are concentrated in trust/privacy, operationalization of the CTI cycle, platforms and dissemination infrastructures, operational integration, actionable interoperability formats, and semantic structures for standardization and integration. Across the corpus, recurrent trade-offs concern privacy versus detail, decentralization versus overhead, curation versus timeliness, automation versus false positives, and operating costs versus semantic expressiveness versus maintenance costs. The answer to the research question is conditional rather than prescriptive: the field has advanced substantially in mechanisms, platforms, standards, and semantic support for CTI sharing, but the evidence base remains limited for strong claims about sustained multi-organizational adoption, longitudinal impact, and universal superiority of any solution family.'
+    book_title: ''
+    volume: '6'
+    doi_isbn: 10.3390/jcp6060221
+    journal_event: Journal of Cybersecurity and Privacy
+    location: ''
+    pages: '221'
+    publisher: MDPI
+    tags:
+      - security
+    people:
+      - sergio_freitas
+      - george_marsicano
+    type: article
+    program: ''
+    advisors: []
+    url: https://www.mdpi.com/2624-800X/6/6/221
+    year: 2026

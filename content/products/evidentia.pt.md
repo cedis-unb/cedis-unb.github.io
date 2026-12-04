@@ -58,6 +58,10 @@ O produto foi estruturado para sustentar um fluxo de trabalho real de revisões 
 - **extração com auditoria**, acompanhando inconsistências, problemas e ajustes necessários nos dados coletados; e
 - **relatar com transparência**, produzindo saídas reproduzíveis e prontas para compartilhamento com orientadores, equipes e avaliadores.
 
+## Uso em pesquisa publicada
+
+O Evidentia Review apoiou a extração e a consolidação dos dados da revisão sistemática {{< link-interno "/publications/2026-sergio-antonio-andrade-de-freitas-cyber-threat-intelligence-sharing-a-systematic-lite" "Cyber Threat Intelligence Sharing: A Systematic Literature Review of Conceptual Artifacts, Technical Solutions, Interoperability Mechanisms, and Semantic Structures" >}}, publicada em 2026 no Journal of Cybersecurity and Privacy, com 172 estudos primários incluídos.
+
 ## Autoria
 
 O produto tem autoria atribuída a:

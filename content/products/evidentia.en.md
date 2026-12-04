@@ -58,6 +58,10 @@ The product was designed to support a real systematic review workflow:
 - **audit extraction work** by tracking issues, inconsistencies, and required fixes in collected data; and
 - **report transparently** through reproducible outputs ready to be shared with supervisors, teams, and stakeholders.
 
+## Use in published research
+
+Evidentia Review supported data extraction and consolidation in the systematic review {{< link-interno "/publications/2026-sergio-antonio-andrade-de-freitas-cyber-threat-intelligence-sharing-a-systematic-lite" "Cyber Threat Intelligence Sharing: A Systematic Literature Review of Conceptual Artifacts, Technical Solutions, Interoperability Mechanisms, and Semantic Structures" >}}, published in 2026 in the Journal of Cybersecurity and Privacy, with 172 primary studies included.
+
 ## Authorship
 
 The product authorship is attributed to:
