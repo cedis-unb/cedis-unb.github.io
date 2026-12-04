@@ -31,7 +31,7 @@ publications:
 - 10.1109/FIE61694.2024.10893473
 - 10.1007/978-3-031-64608-9_4
 featured_image: "../assets/images/featured/project_inovacao_digital_gamificacao.webp"
-summary: "Projeto guarda-chuva em andamento voltado à pesquisa e ao desenvolvimento de estratégias digitais, gamificação, indicadores e produtos educacionais para ensino, divulgação científica e engenharia de software."
+summary: "Projeto guarda-chuva em andamento voltado a conceber, aplicar e avaliar estratégias de gamificação e produtos digitais no ensino, na divulgação científica e na engenharia de software."
 authorimage: ../assets/images/global/author.webp
 categories:
 - project
@@ -53,7 +53,7 @@ tags:
 
 **Projeto em andamento.** Período: 2021-Atual.
 
-Este projeto reúne frentes de pesquisa, desenvolvimento e aplicação de **inovação digital** e **gamificação** em contextos de ensino, divulgação científica e engenharia de software. A iniciativa funciona como um guarda-chuva para estudos e produtos que investigam como ambientes digitais, indicadores, perfis motivacionais, experiências gamificadas e recursos interativos podem apoiar aprendizagem, engajamento, colaboração e disseminação de conhecimento.
+Este projeto reúne frentes de pesquisa, desenvolvimento e aplicação de **inovação digital** e **gamificação** em contextos de ensino, divulgação científica e engenharia de software. A iniciativa funciona como um guarda-chuva para estudos e produtos que investigam como ambientes digitais, perfis motivacionais, experiências gamificadas e recursos interativos podem apoiar aprendizagem, engajamento, colaboração e disseminação de conhecimento.
 
 No CEDIS, a linha conecta ações em disciplinas de Engenharia de Software, projetos de iniciação científica, produtos educacionais e experiências de divulgação científica, mantendo articulação com áreas como metodologias ativas, learning analytics, gamificação e engenharia de software.
 
@@ -75,10 +75,10 @@ No CEDIS, a linha conecta ações em disciplinas de Engenharia de Software, proj
 
 O projeto tem como objetivos principais:
 
-- investigar modelos e processos de gamificação aplicados ao ensino, à divulgação científica e à prática de engenharia de software;
-- desenvolver e avaliar produtos digitais que apoiem aprendizagem, acompanhamento de turmas, progressão, feedback e engajamento;
-- estruturar indicadores e instrumentos para apoiar decisões pedagógicas baseadas em evidências; e
-- transformar resultados de pesquisa em ferramentas, materiais e experiências reutilizáveis em contextos acadêmicos e institucionais.
+- investigar modelos e processos de gamificação e os perfis motivacionais dos públicos a que se destinam;
+- projetar e aplicar experiências gamificadas em disciplinas de graduação, em ações de divulgação científica e em equipes de desenvolvimento de software;
+- desenvolver produtos digitais interativos que apoiem a aprendizagem, o engajamento e a colaboração; e
+- avaliar os efeitos dessas experiências e produtos sobre o ensino, o alcance da divulgação e as práticas de desenvolvimento de software.
 
 ## Frentes relacionadas
 
@@ -86,8 +86,11 @@ Entre as frentes conectadas a este projeto estão:
 
 - produtos de apoio ao ensino de engenharia de software, incluindo {{< link-interno "/products/devdog" "DevDog" >}}, {{< link-interno "/products/gitranking" "Git Ranking" >}} e {{< link-interno "/products/moodlegam" "MoodleGam" >}};
 - experiências digitais de aprendizagem ativa, visualização e apresentação interativa, incluindo {{< link-interno "/products/abyssia" "AbyssIA" >}}, {{< link-interno "/products/atloria" "Atloria" >}} e {{< link-interno "/products/deckmanager" "CEDIS Deck Manager" >}};
-- soluções digitais com impacto educacional e social, como {{< link-interno "/products/nativo" "Nativo" >}}; e
-- estudos sobre perfis motivacionais, indicadores de aprendizagem e personalização de ambientes educacionais.
+- soluções digitais com impacto educacional e social, como {{< link-interno "/products/nativo" "Nativo" >}};
+- gamificação aplicada a equipes e processos de desenvolvimento de software; e
+- estudos sobre perfis motivacionais e personalização de experiências gamificadas.
+
+A predição de engajamento e de desempenho dos estudantes nas disciplinas gamificadas é tratada em um subprojeto próprio, o {{< link-interno "/projects/framework_preditivo_engajamento" "Framework preditivo de engajamento e desempenho discente" >}}.
 
 ## Equipe
 

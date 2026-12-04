@@ -28,7 +28,7 @@ products:
 publications:
 - publication_2026_sergio_antonio_andrade_de_freitas_a_motivation_aware_diagnostic_instrument_for_person
 featured_image: "../assets/images/featured/project_framework_preditivo_engajamento.webp"
-summary: "Projeto de pesquisa em andamento, iniciado no ciclo PIBIC 2025-2026 e voltado à criação de um framework preditivo para engajamento e desempenho discente em ambientes de aprendizagem gamificados, combinando Octalysis, indicadores neurocientíficos, learning analytics e machine learning."
+summary: "Projeto de pesquisa em andamento, iniciado no ciclo PIBIC 2025-2026, que busca compreender e antecipar as variações de engajamento e de desempenho de estudantes em disciplinas gamificadas, combinando Octalysis, indicadores de aprendizagem fundamentados em neurociência, learning analytics e machine learning."
 authorimage: ../assets/images/global/author.webp
 categories:
 - project
@@ -48,9 +48,11 @@ tags:
 
 **Projeto em andamento.** Iniciado em 2025. O ciclo PIBIC 2025–2026 foi concluído, com bolsas encerradas em outubro de 2026, e a pesquisa continua.
 
-Este projeto investiga a construção de um **framework preditivo de engajamento e desempenho discente** para ambientes de aprendizagem gamificados. A proposta combina princípios do **Octalysis**, indicadores neurocientíficos associados à aprendizagem, learning analytics e modelos de machine learning para apoiar decisões pedagógicas mais precoces, personalizadas e orientadas por evidências.
+Este projeto busca compreender e antecipar as variações de engajamento e de desempenho de estudantes ao longo de disciplinas gamificadas, por meio de um **framework preditivo de engajamento e desempenho discente**, para apoiar decisões pedagógicas preventivas. Parte do princípio de que o perfil motivacional, os padrões de participação e os indicadores de aprendizagem, analisados de forma integrada, trazem evidências capazes de sinalizar com antecedência estados de baixo engajamento.
 
-O projeto parte de experiências concretas de gamificação em disciplinas de graduação, incluindo a experiência **Alvorecer Feudal**, e organiza esses dados em instrumentos diagnósticos, indicadores e modelos capazes de apoiar a personalização de estratégias de ensino.
+A proposta combina o perfil motivacional descrito pelo **Octalysis**, indicadores de aprendizagem fundamentados em neurociência, learning analytics e modelos de machine learning. O projeto parte de experiências concretas de gamificação em disciplinas de graduação, incluindo a experiência **Alvorecer Feudal**, e organiza esses dados em instrumentos diagnósticos e modelos preditivos.
+
+O recorte é o da disciplina. A análise institucional de evasão é tratada no projeto {{< link-interno "/projects/ia_dados_transformacao_digital" "Inteligência artificial e análise de dados para a transformação digital" >}}, e os indicadores de aprendizagem usados aqui vêm do {{< link-interno "/projects/programa_a3m" "A3M" >}}.
 
 ## Dados gerais
 
@@ -65,17 +67,16 @@ O projeto parte de experiências concretas de gamificação em disciplinas de gr
 | Instituição de execução | Universidade de Brasília |
 | Órgão/Unidade | Faculdade de Ciências e Tecnologias em Engenharia |
 | Cooperação instituição de pesquisa e empresa | Não informada no cadastro do projeto |
-| Potencial de inovação | Framework, instrumentos diagnósticos, indicadores e modelos preditivos para personalização de ambientes gamificados de aprendizagem |
+| Potencial de inovação | Framework, instrumentos diagnósticos e modelos preditivos para apoiar intervenções pedagógicas em ambientes gamificados de aprendizagem |
 
 ## Objetivos
 
 O projeto tem como objetivos principais:
 
-- estruturar um framework para prever engajamento e desempenho discente em ambientes de aprendizagem gamificados;
-- combinar dimensões motivacionais do Octalysis com indicadores de aprendizagem, engajamento e desempenho;
-- explorar modelos de machine learning para apoiar predições e recomendações pedagógicas;
-- consolidar instrumentos diagnósticos aplicáveis no início do semestre; e
-- apoiar a evolução dos produtos {{< link-interno "/products/edutrack" "EduTrack" >}} e {{< link-interno "/products/edutrackai" "EduTrack AI" >}}.
+- caracterizar o perfil motivacional e a trajetória de participação dos estudantes em ambientes de aprendizagem gamificados;
+- construir e comparar modelos preditivos de engajamento e de desempenho a partir de dados motivacionais, comportamentais e de aprendizagem;
+- traduzir as predições em sinais interpretáveis pelo docente, que orientem intervenções em tempo oportuno; e
+- avaliar o efeito dessas intervenções sobre o engajamento, o desempenho e a permanência dos estudantes nas disciplinas.
 
 ## Equipe
 

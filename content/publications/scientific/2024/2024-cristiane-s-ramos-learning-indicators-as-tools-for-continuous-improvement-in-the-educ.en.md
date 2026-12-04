@@ -38,7 +38,6 @@ authors_structured:
 tags:
 - active_learning
 - project_a3m
-- project_framework_preditivo_engajamento
 advisors: []
 doi_isbn: 10.5281/zenodo.14062523
 source_title: PAEE/ALE 2024 - International Conference on Active Learning in Engineering

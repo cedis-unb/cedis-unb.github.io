@@ -20,7 +20,7 @@ authors_structured:
 tags:
 - gamification
 - active_learning
-- project_framework_preditivo_engajamento
+- project_a3m
 advisors:
 - sergio_freitas
 doi_isbn: ''

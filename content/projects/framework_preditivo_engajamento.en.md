@@ -28,7 +28,7 @@ products:
 publications:
 - publication_2026_sergio_antonio_andrade_de_freitas_a_motivation_aware_diagnostic_instrument_for_person
 featured_image: "../assets/images/featured/project_framework_preditivo_engajamento.webp"
-summary: "Ongoing research project, started in the 2025-2026 PIBIC cycle and focused on creating a predictive framework for student engagement and performance in gamified learning environments by combining Octalysis, neuroscientific indicators, learning analytics, and machine learning."
+summary: "Ongoing research project, started in the 2025-2026 PIBIC cycle, that seeks to understand and anticipate variations in student engagement and performance in gamified courses by combining Octalysis, neuroscience-based learning indicators, learning analytics, and machine learning."
 authorimage: ../assets/images/global/author.webp
 categories:
 - project
@@ -48,9 +48,11 @@ tags:
 
 **Ongoing project.** Started in 2025. The 2025–2026 PIBIC cycle was completed, with scholarships ending in October 2026, and the research continues.
 
-This project investigates the construction of a **predictive framework for student engagement and performance** in gamified learning environments. The proposal combines **Octalysis** principles, learning-related neuroscientific indicators, learning analytics, and machine learning models to support earlier, more personalized, evidence-based pedagogical decisions.
+This project seeks to understand and anticipate variations in student engagement and performance throughout gamified courses, through a **predictive framework for student engagement and performance**, in order to support preventive pedagogical decisions. It assumes that the motivational profile, participation patterns, and learning indicators, when analyzed together, provide evidence that can signal states of low engagement in advance.
 
-The project builds on concrete gamification experiences in undergraduate courses, including the **Feudal Dawn** experience, and organizes their data into diagnostic instruments, indicators, and models that support the personalization of teaching strategies.
+The proposal combines the motivational profile described by **Octalysis**, neuroscience-based learning indicators, learning analytics, and machine learning models. The project builds on concrete gamification experiences in undergraduate courses, including the **Feudal Dawn** experience, and organizes their data into diagnostic instruments and predictive models.
+
+The scope is the individual course. Institution-level dropout analysis is handled by the project {{< link-interno "/projects/ia_dados_transformacao_digital" "Artificial intelligence and data analysis for digital transformation" >}}, and the learning indicators used here come from {{< link-interno "/projects/programa_a3m" "A3M" >}}.
 
 ## General data
 
@@ -65,17 +67,16 @@ The project builds on concrete gamification experiences in undergraduate courses
 | Executing institution | University of Brasilia |
 | Unit | Faculty of Sciences and Technologies in Engineering |
 | Research institution-company cooperation | Not informed in the project record |
-| Innovation potential | Framework, diagnostic instruments, indicators, and predictive models for personalizing gamified learning environments |
+| Innovation potential | Framework, diagnostic instruments, and predictive models to support pedagogical interventions in gamified learning environments |
 
 ## Objectives
 
 The main objectives are to:
 
-- structure a framework to predict student engagement and performance in gamified learning environments;
-- combine Octalysis motivational dimensions with learning, engagement, and performance indicators;
-- explore machine learning models to support predictions and pedagogical recommendations;
-- consolidate diagnostic instruments applicable at the start of a semester; and
-- support the evolution of the {{< link-interno "/products/edutrack" "EduTrack" >}} and {{< link-interno "/products/edutrackai" "EduTrack AI" >}} products.
+- characterize the motivational profile and participation trajectory of students in gamified learning environments;
+- build and compare predictive models of engagement and performance from motivational, behavioral, and learning data;
+- translate predictions into signals that teachers can interpret and that guide timely interventions; and
+- evaluate the effect of these interventions on student engagement, performance, and retention in the courses.
 
 ## Team
 

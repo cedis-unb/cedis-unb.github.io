@@ -1501,7 +1501,6 @@ items:
     tags:
       - active_learning
       - project_a3m
-      - project_framework_preditivo_engajamento
     people:
       - sergio_freitas
       - cristiane_ramos
@@ -1794,7 +1793,7 @@ items:
     tags:
       - learning_analytics
       - machine_learning
-      - project_framework_preditivo_engajamento
+      - project_ia_dados_transformacao_digital
     people:
       - sergio_freitas
       - cristiane_ramos
@@ -2895,7 +2894,7 @@ items:
     tags:
       - education
       - learning_analytics
-      - project_framework_preditivo_engajamento
+      - project_ia_dados_transformacao_digital
     type: tcc
     program: curso_esw
     advisors:
@@ -5644,7 +5643,7 @@ items:
     tags:
       - gamification
       - active_learning
-      - project_framework_preditivo_engajamento
+      - project_a3m
     type: tcc
     program: ''
     advisors:

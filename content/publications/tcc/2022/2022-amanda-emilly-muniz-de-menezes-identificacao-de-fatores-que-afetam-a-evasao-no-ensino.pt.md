@@ -23,7 +23,7 @@ authors_structured:
 tags:
 - education
 - learning_analytics
-- project_framework_preditivo_engajamento
+- project_ia_dados_transformacao_digital
 advisors:
 - cristiane_ramos
 doi_isbn: ''

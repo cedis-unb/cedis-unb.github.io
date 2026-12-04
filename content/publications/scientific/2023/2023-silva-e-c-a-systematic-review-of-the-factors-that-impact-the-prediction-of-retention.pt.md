@@ -28,7 +28,7 @@ authors_structured:
 tags:
 - learning_analytics
 - machine_learning
-- project_framework_preditivo_engajamento
+- project_ia_dados_transformacao_digital
 advisors: []
 doi_isbn: 10.24251/HICSS.2023.157
 source_title: 56th Hawaii International Conference on System Sciences (HICSS 2023)

@@ -128,6 +128,25 @@ A regra de decisão é sempre do mais específico para o mais amplo:
    projeto individual apenas porque esse projeto pertence ao macro. O
    template deve conseguir agregar por relação guarda-chuva.
 
+**Fronteiras entre os projetos de gamificação, IA e dados e o Framework
+preditivo** (alinhadas aos textos do Lattes em 2026-12):
+
+- `project_inovacao_digital_gamificacao` concebe, aplica e avalia a
+  gamificação e os produtos digitais. O foco é o ambiente.
+- `project_ia_dados_transformacao_digital` entrega soluções para a
+  organização: gestão acadêmica, informação científica e serviços
+  especializados. Análise institucional de evasão fica aqui.
+- `project_framework_preditivo_engajamento` prevê engajamento e desempenho do
+  estudante dentro da disciplina gamificada, a partir de 2025. Produções
+  anteriores a 2025 não levam essa tag.
+- Os indicadores de aprendizagem em si pertencem ao `project_a3m`; o Framework
+  apenas os usa. A infraestrutura de learning analytics pertence ao
+  `project_ecossistema_cedis`.
+
+Nas páginas, escreva "indicadores de aprendizagem fundamentados em
+neurociência", não "indicadores neurocientíficos"; os títulos registrados das
+iniciações científicas ficam como estão.
+
 Macroprojetos atuais:
 
 | ID | Nome |

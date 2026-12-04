@@ -31,7 +31,7 @@ publications:
 - 10.1109/FIE61694.2024.10893473
 - 10.1007/978-3-031-64608-9_4
 featured_image: "../assets/images/featured/project_inovacao_digital_gamificacao.webp"
-summary: "Ongoing umbrella project focused on research and development of digital strategies, gamification, indicators, and educational products for teaching, science outreach, and software engineering."
+summary: "Ongoing umbrella project focused on designing, applying, and evaluating gamification strategies and digital products in teaching, science outreach, and software engineering."
 authorimage: ../assets/images/global/author.webp
 categories:
 - project
@@ -53,7 +53,7 @@ tags:
 
 **Ongoing project.** Period: 2021-Present.
 
-This project brings together research, development, and applied work on **digital innovation** and **gamification** in teaching, science outreach, and software engineering contexts. It works as an umbrella initiative for studies and products that investigate how digital environments, indicators, motivational profiles, gamified experiences, and interactive resources can support learning, engagement, collaboration, and knowledge dissemination.
+This project brings together research, development, and applied work on **digital innovation** and **gamification** in teaching, science outreach, and software engineering contexts. It works as an umbrella initiative for studies and products that investigate how digital environments, motivational profiles, gamified experiences, and interactive resources can support learning, engagement, collaboration, and knowledge dissemination.
 
 At CEDIS, this line connects Software Engineering courses, undergraduate research, educational products, and science outreach experiences, while keeping a strong relationship with active learning, learning analytics, gamification, and software engineering.
 
@@ -75,10 +75,10 @@ At CEDIS, this line connects Software Engineering courses, undergraduate researc
 
 The main objectives are to:
 
-- investigate gamification models and processes applied to teaching, science outreach, and software engineering practice;
-- develop and evaluate digital products that support learning, class monitoring, progression, feedback, and engagement;
-- structure indicators and instruments to support evidence-based pedagogical decisions; and
-- turn research outcomes into reusable tools, materials, and experiences for academic and institutional contexts.
+- investigate gamification models and processes and the motivational profiles of the audiences they are meant for;
+- design and apply gamified experiences in undergraduate courses, science outreach actions, and software development teams;
+- develop interactive digital products that support learning, engagement, and collaboration; and
+- evaluate the effects of these experiences and products on teaching, on the reach of science outreach, and on software development practices.
 
 ## Related fronts
 
@@ -86,8 +86,11 @@ Connected fronts include:
 
 - products supporting software engineering education, including {{< link-interno "/products/devdog" "DevDog" >}}, {{< link-interno "/products/gitranking" "Git Ranking" >}}, and {{< link-interno "/products/moodlegam" "MoodleGam" >}};
 - digital experiences for active learning, visualization, and interactive presentations, including {{< link-interno "/products/abyssia" "AbyssIA" >}}, {{< link-interno "/products/atloria" "Atloria" >}}, and {{< link-interno "/products/deckmanager" "CEDIS Deck Manager" >}};
-- digital solutions with educational and social impact, such as {{< link-interno "/products/nativo" "Nativo" >}}; and
-- studies on motivational profiling, learning indicators, and personalization of educational environments.
+- digital solutions with educational and social impact, such as {{< link-interno "/products/nativo" "Nativo" >}};
+- gamification applied to software development teams and processes; and
+- studies on motivational profiling and personalization of gamified experiences.
+
+The prediction of student engagement and performance in gamified courses is handled by a dedicated subproject, the {{< link-interno "/projects/framework_preditivo_engajamento" "Predictive framework for student engagement and performance" >}}.
 
 ## Team
 
