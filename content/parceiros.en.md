@@ -90,6 +90,17 @@ partners:
       - "CEDIS presence at European conferences"
     url: "https://www.uevora.pt/investigar/unidades-id/vista-lab"
 
+  - id: cenia
+    name: "CenIA"
+    full_name: "Integrated Research Center in Artificial Intelligence — University of Brasília"
+    logo: "images/global/cenia.png"
+    logo_alt: "CenIA"
+    story: "UnB's research network in artificial intelligence, bringing together researchers and laboratories from different academic units, including FCTE. CEDIS is one of the associated laboratories and contributes through its research line on artificial intelligence, language processing, and data science."
+    outcomes:
+      - "CEDIS among the center's associated laboratories"
+      - "A group researcher among the center's members"
+    url: "https://cenia.unb.br"
+
 awards_heading: "Awards and institutional milestones"
 awards_lead: "Recognitions, conference awards, mentions, and milestones CEDIS has accumulated over the years."
 awards:

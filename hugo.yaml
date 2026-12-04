@@ -55,6 +55,9 @@ languages:
           - identifier: labvista
             image: "images/global/labvista.svg"
             alt: "LabVista"
+          - identifier: CenIA
+            image: "images/global/cenia.png"
+            alt: "CenIA"
       p4:
         heading: "Últimas notícias"
         content:
@@ -351,6 +354,9 @@ languages:
           - identifier: labvista
             image: "images/global/labvista.svg"
             alt: "LabVista"
+          - identifier: CenIA
+            image: "images/global/cenia.png"
+            alt: "CenIA"
       p4:
         heading: "Latest News"
         content:

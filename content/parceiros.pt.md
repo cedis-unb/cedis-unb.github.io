@@ -89,6 +89,17 @@ partners:
       - "Presença do CEDIS em conferências europeias"
     url: "https://www.uevora.pt/investigar/unidades-id/vista-lab"
 
+  - id: cenia
+    name: "CenIA"
+    full_name: "Centro Integrado de Pesquisa em Inteligência Artificial da UnB"
+    logo: "images/global/cenia.png"
+    logo_alt: "CenIA"
+    story: "Rede de pesquisa em inteligência artificial da UnB, que reúne pesquisadores e laboratórios de diferentes unidades acadêmicas, entre elas a FCTE. O CEDIS é um dos laboratórios associados e contribui com sua linha de inteligência artificial, processamento de linguagem e ciência de dados."
+    outcomes:
+      - "CEDIS entre os laboratórios associados ao centro"
+      - "Pesquisador do grupo entre os membros do centro"
+    url: "https://cenia.unb.br"
+
 awards_heading: "Prêmios e marcos institucionais"
 awards_lead: "Reconhecimentos, prêmios em conferência, menções e marcos que o CEDIS acumulou ao longo dos anos."
 awards:
