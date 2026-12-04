@@ -1538,6 +1538,20 @@ people:
   tags:
   - active
   year: 2021
+- name: Thiago Viana Fernandes
+  slug: thiago_viana_fernandes
+  categories:
+  - people
+  - master_student
+  title:
+    pt: (Em definição)
+    en: (not defined)
+  program: curso_ppca
+  advisors:
+  - andre_lanna
+  tags:
+  - active
+  year: 2026
 - name: Allan Jefrey Pereira Nobre
   slug: allan_jefrey_pereira_nobre
   categories:
@@ -3276,6 +3290,48 @@ people:
   - active
   - digital_transformation
   year: 2025
+- name: Francisco Antonio Lopes de Farias
+  slug: francisco_antonio_lopes_de_farias
+  categories:
+  - people
+  - master_student
+  title:
+    pt: (Em definição)
+    en: (not defined)
+  program: curso_ppca
+  advisors:
+  - george_marsicano
+  tags:
+  - active
+  year: 2027
+- name: Hugo Emílio dos Santos Machado
+  slug: hugo_emilio_dos_santos_machado
+  categories:
+  - people
+  - master_student
+  title:
+    pt: (Em definição)
+    en: (not defined)
+  program: curso_ppca
+  advisors:
+  - george_marsicano
+  tags:
+  - active
+  year: 2027
+- name: Lucas Rodrigues da Silva
+  slug: lucas_rodrigues_da_silva
+  categories:
+  - people
+  - master_student
+  title:
+    pt: (Em definição)
+    en: (not defined)
+  program: curso_ppca
+  advisors:
+  - george_marsicano
+  tags:
+  - active
+  year: 2026
 - name: Emanuel Galhardo de Oliveira
   slug: emanuel_galhardo_de_oliveira
   categories:
