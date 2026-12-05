@@ -26,6 +26,7 @@ categories:
 - sergio_freitas
 - george_marsicano
 - lucas_freitas
+- cristiane_ramos
 tags:
 - app
 - ai
@@ -69,6 +70,7 @@ The product authorship is attributed to:
 - Prof. {{< link-interno "/people/sergio_freitas" "Sergio Antônio Andrade de Freitas" >}}
 - Prof. {{< link-interno "/people/george_marsicano" "George Correia Marsicano" >}}
 - {{< link-interno "/people/collaborators/lucas_freitas" "Lucas Monteiro Freitas" >}}
+- Prof. {{< link-interno "/people/cristiane_ramos" "Cristiane Soares Ramos" >}}
 
 All affiliated with **CEDIS/University of Brasília**.
 
